@@ -1,52 +1,24 @@
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <style>
-        body {
-            margin: 0px 0px 0px 0px; 
-            background-color: #ffffff;
-        }
-      img.schall {
-            border: none;
-            margin: auto;
-            position: absolute;
-            top: 0; left: 0; bottom: 0; right: 0;
-        }
-        div.bottom {
-            border-top: solid 1px;
-            position: fixed;
-            bottom:0px; 
-            width: 100%;
-            text-align:center;
-            background-color: darkgray;
-            text-color: black;
-            font-family: courier, sans-serif;
-            font-size: 9pt; 
-        }
-        a:link {
-            color:#000000;
-            text-decoration: none
-        }
-        a:visited {
-            color:#000000;
-            text-decoration: none
-        }
-        a:hover {
-            color:#f00000;
-            text-decoration: none;
-            font-weight: bold;
-            font-style: italic;
-        }
-        a:active {
-            color:#f00000;
-            text-decoration: none
-        }
-    </style>
-</head>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+    <title>tubit</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="snow.js" defer></script>
+    </head>
 <body>
-    <img class='schall' src="geh_weh.jpg" />
-    <div class='bottom'>
-        <a href="http://twitter.com/tubit">twitter</a> - <a href="https://github.com/tubit">github</a>
-    </div>
+    <main>
+        <img class="schall" src="heinrichhertz2.jpg" alt="Heinrich Hertz">
+    </main>
+    <footer class="bottom">
+        <nav aria-label="Social profiles">
+            <a href="https://www.linkedin.com/in/denniskonert/">LinkedIn</a> <span aria-hidden="true">-</span>
+            <a href="https://github.com/tubit">github</a> <span aria-hidden="true">-</span>
+            <a rel="me" href="https://norden.social/@dnns">Mastodon</a>
+        </nav>
+    </footer>
 </body>
 </html>
